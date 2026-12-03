@@ -21,6 +21,7 @@ export default defineConfig({
         beCuuSinh: resolve(__dirname, 'be-cuu-sinh.html'),
         doLuong: resolve(__dirname, 'do-luong.html'),
         nuiLua: resolve(__dirname, 'nui-lua.html'),
+        motMuaLamNong: resolve(__dirname, 'mot-mua-lam-nong.html'),
       }
     }
   }
