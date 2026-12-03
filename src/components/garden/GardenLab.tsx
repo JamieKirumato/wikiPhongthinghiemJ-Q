@@ -79,7 +79,7 @@ export function GardenLab() {
   return <div className="garden-app">
     <header className="garden-header">
       <a className="garden-brand" href="/"><span className="brand-icon"><Sprout size={25}/></span><span>Vườn khám phá<small>PHÒNG THÍ NGHIỆM THIÊN NHIÊN</small></span></a>
-      <div className="header-actions"><span className="prototype">Bản thử trải nghiệm</span><button onClick={()=>{setPlaying(false);setPanel('guide');}}><BookOpen size={17}/><span>Góc giáo viên</span></button></div>
+      <div className="header-actions"><span className="prototype">Bản thử trải nghiệm</span><button aria-label="Góc giáo viên" onClick={()=>{setPlaying(false);setPanel('guide');}}><BookOpen size={17}/><span>Góc giáo viên</span></button></div>
     </header>
     <main>
       <div className="garden-intro"><div><div className="eyebrow"><span/> GIEO MỘT HẠT · KHÁM PHÁ MỘT THẾ GIỚI</div><h1>Một mùa làm nông<span>từ hạt giống đến quả đầu tiên.</span></h1><p>Chăm khu vườn của bạn. Thử một cách khác. Xem cây kể câu chuyện của mình.</p></div><div className="season-note"><Leaf size={24}/><span>Mùa trồng đầu tiên<strong>Đậu cô ve dạng bụi</strong></span></div></div>
